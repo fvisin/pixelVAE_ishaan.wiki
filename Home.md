@@ -36,3 +36,9 @@ TODO LIST
     * [ ] Nice images
     * [ ] Likelihood
 * [ ] Semi-supervised setting
+
+SOTA
+----
+* MNIST
+* Cifar10
+* LSUN bedrooms
